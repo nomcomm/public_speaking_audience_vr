@@ -1,0 +1,25 @@
+feature,outcome,r,ci_low,ci_high,p,n
+Motion expressiveness,VR audience rating,0.4976,0.1366,0.742,0.0097,27
+Motion expressiveness,"Online rating, audiovisual",0.3722,-0.0269,0.6689,0.067,26
+Motion expressiveness,"Online rating, nonverbal only",0.6695,0.381,0.8392,0.0002,27
+Motion expressiveness,Gaze ISC,0.6967,0.4238,0.8537,0.0001,27
+Motion expressiveness,Pupil ISC,-0.1461,-0.5049,0.2557,0.4762,27
+Motion expressiveness,Heart rate ISC,-0.0719,-0.4468,0.3245,0.727,27
+Motion expressiveness,Skin conductance ISC,-0.4196,-0.6941,-0.0385,0.0328,27
+Motion expressiveness,Looking away,-0.1172,-0.4826,0.283,0.5687,27
+Speaking rate (words per minute),VR audience rating,0.6634,0.3789,0.8333,0.0002,28
+Speaking rate (words per minute),"Online rating, audiovisual",0.5858,0.2567,0.7932,0.0017,27
+Speaking rate (words per minute),"Online rating, nonverbal only",0.3899,0.0116,0.6706,0.0444,28
+Speaking rate (words per minute),Gaze ISC,0.2755,-0.1168,0.5934,0.1643,28
+Speaking rate (words per minute),Pupil ISC,-0.0806,-0.447,0.3089,0.6893,28
+Speaking rate (words per minute),Heart rate ISC,0.0141,-0.3679,0.3921,0.9442,28
+Speaking rate (words per minute),Skin conductance ISC,-0.265,-0.586,0.1279,0.1816,28
+Speaking rate (words per minute),Looking away,0.0548,-0.3321,0.426,0.786,28
+Vocal arousal,VR audience rating,0.5906,0.2716,0.7927,0.0012,28
+Vocal arousal,"Online rating, audiovisual",0.4908,0.1277,0.7379,0.0109,27
+Vocal arousal,"Online rating, nonverbal only",0.5493,0.2139,0.7688,0.003,28
+Vocal arousal,Gaze ISC,0.3311,-0.056,0.6316,0.0916,28
+Vocal arousal,Pupil ISC,-0.1928,-0.5337,0.202,0.3352,28
+Vocal arousal,Heart rate ISC,-0.4221,-0.6912,-0.0501,0.0283,28
+Vocal arousal,Skin conductance ISC,-0.2284,-0.5598,0.166,0.2518,28
+Vocal arousal,Looking away,0.0837,-0.3061,0.4494,0.6782,28

@@ -1,0 +1,3 @@
+scale,n,mean,sd,share_above_midpoint,alpha
+presence (1-5),80,3.458,0.7,0.75,0.682
+simulator sickness (1-4),80,1.583,0.468,0.05,0.813

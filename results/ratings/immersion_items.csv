@@ -1,0 +1,15 @@
+,mean,std
+sick_discomfort,1.638,0.716
+sick_fatigue,1.938,0.919
+sick_eyestrain,1.95,0.855
+sick_focusing,2.15,0.843
+sick_headache,1.3,0.582
+sick_head_fullness,1.438,0.691
+sick_blurred_vision,1.612,0.934
+sick_dizzy,1.125,0.487
+sick_vertigo,1.1,0.439
+presence_transported,3.525,1.125
+presence_three_dimensional,4.138,0.896
+presence_proportions,3.312,1.001
+presence_move_freely,2.838,1.152
+presence_physically_present,3.475,1.079

@@ -1,0 +1,12 @@
+variable,n,mean,sd,min,max
+"1. Engagement, VR audience (1–5)",28,2.602,0.731,1.513,4.051
+"2. Engagement, online, audiovisual (1–7)",27,3.735,0.982,2.071,5.786
+"3. Engagement, online, nonverbal only (1–7)",28,4.412,1.184,2.2,6.4
+4. Motion expressiveness,27,2.638,1.706,0.696,7.336
+5. Speaking rate (words per minute),28,126.687,22.328,80.613,164.391
+6. Vocal arousal,28,0.387,0.152,0.06,0.65
+7. Gaze alignment,28,0.178,0.126,-0.004,0.466
+8. Pupil alignment,28,0.094,0.09,-0.043,0.41
+9. Heart rate alignment,28,0.094,0.106,-0.08,0.467
+10. Skin conductance alignment,28,0.011,0.055,-0.077,0.115
+11. Looking away (share of talk),28,0.08,0.021,0.042,0.115

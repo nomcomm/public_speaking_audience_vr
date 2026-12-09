@@ -1,0 +1,11 @@
+measure,half_r,reliability,half_r_low,half_r_high
+isc_gaze,0.898,0.946,0.835,0.948
+isc_pupil,0.485,0.653,0.256,0.698
+isc_hr,0.584,0.738,0.378,0.763
+isc_gsr_phasic,0.097,0.177,-0.227,0.422
+alignment,0.616,0.762,0.404,0.792
+alignment_3,0.731,0.845,0.57,0.854
+looking_away,0.37,0.54,0.151,0.592
+looking_away_10,0.514,0.679,0.298,0.71
+looking_away_20,0.262,0.415,0.04,0.477
+gaze_dist_mean,0.594,0.745,0.424,0.752

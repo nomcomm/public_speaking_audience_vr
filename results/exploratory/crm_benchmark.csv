@@ -1,0 +1,9 @@
+online_audience,window,r,ci_low,ci_high,p,n
+audiovisual,0–5 s,0.2449,-0.149,0.5717,0.2183,28
+audiovisual,5–23 s,0.8335,0.6637,0.9216,0.0,28
+audiovisual,23–42 s,0.8109,0.6229,0.9104,0.0,28
+audiovisual,42–60 s,0.8585,0.7101,0.9338,0.0,28
+nonverbal only,0–5 s,0.2891,-0.1021,0.6029,0.1436,28
+nonverbal only,5–23 s,0.5644,0.2348,0.7777,0.0022,28
+nonverbal only,23–42 s,0.5832,0.2611,0.7885,0.0014,28
+nonverbal only,42–60 s,0.5059,0.1558,0.743,0.0071,28

@@ -1,0 +1,6 @@
+status,trials
+used,845
+flat signal (sensor not recording),177
+fewer than 5 A/D levels during the speech,60
+viewer has fewer than 7 usable trials,7
+more than 25% of the speech invalid,1

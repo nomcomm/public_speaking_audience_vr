@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite this repository."
+type: dataset
+title: "Audience responses to public speaking in virtual reality: de-identified data, analysis code and results"
+version: 1.0.0
+date-released: 2026-12-09
+license:
+  - MIT
+  - CC-BY-4.0
+repository-code: "https://github.com/nomcomm/public_speaking_audience_vr"
+authors:
+  - family-names: Bartling
+    given-names: Benjamin
+    affiliation: "Michigan State University"
+  - family-names: Schmälzle
+    given-names: Ralf
+    affiliation: "Michigan State University"
+  - family-names: Lim
+    given-names: Sue
+    affiliation: "Purdue University"
+  - family-names: Bente
+    given-names: Gary
+    affiliation: "Michigan State University"
+keywords:
+  - public speaking
+  - audience response
+  - virtual reality
+  - psychophysiology
+  - eye tracking
+  - inter-subject correlation
+references:
+  - type: grant
+    title: "Neurocognitive and behavioral constituents of nonverbal speaker-listener attunement during science communication"
+    institution:
+      name: "National Science Foundation"
+    number: "2302608"

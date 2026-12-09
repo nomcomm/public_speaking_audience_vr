@@ -1,0 +1,5 @@
+predictor,r,ci_low,ci_high,p,n,r_list_A,n_A,r_list_B,n_B
+"Online rating, nonverbal only",0.6592,0.3725,0.831,0.0002,28,0.7506,14,0.566,14
+Motion expressiveness,0.6967,0.4238,0.8537,0.0001,27,0.8525,14,0.5195,13
+"Online rating, audiovisual",0.4737,0.1058,0.7276,0.0145,27,0.9021,13,0.0554,14
+VR audience rating,0.5491,0.2136,0.7687,0.003,28,0.788,14,0.3055,14

@@ -1,0 +1,12 @@
+test,strength,level,estimate,r,ci_low,ci_high,p,n,p_holm
+H2a alignment composite,online audience (audiovisual),speech,partial r,0.0479,-0.3459,0.4273,0.8163,27,1.0
+H2b looking away,online audience (audiovisual),"trial (viewer, speech random)",change in share of time per SD of strength,-0.0007,-0.0087,0.0073,0.8702,968,1.0
+"looking away, speech level",online audience (audiovisual),speech,partial r,-0.0417,-0.4223,0.3513,0.8396,27,
+"alignment, three channels with H1 support",online audience (audiovisual),speech,partial r,0.1729,-0.2298,0.5251,0.3982,27,
+"looking away, 10°",online audience (audiovisual),speech,partial r,-0.176,-0.5274,0.2268,0.3897,27,
+"looking away, 20°",online audience (audiovisual),speech,partial r,-0.1411,-0.5011,0.2605,0.4918,27,
+gaze distance from speaker,online audience (audiovisual),speech,partial r,-0.1405,-0.5006,0.261,0.4935,27,
+alignment composite,VR audience's own rating,speech,partial r,-0.0689,-0.4375,0.3195,0.7326,28,
+alignment composite,online audience (nonverbal only),speech,partial r,0.0413,-0.3441,0.4148,0.8378,28,
+"looking away, speech level",VR audience's own rating,speech,partial r,-0.1461,-0.4985,0.2476,0.467,28,
+"looking away, speech level",online audience (nonverbal only),speech,partial r,-0.2156,-0.5505,0.1791,0.28,28,

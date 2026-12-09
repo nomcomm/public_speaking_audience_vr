@@ -1,0 +1,9 @@
+channel,list,trials_recorded,trials_used,viewers,viewers_per_talk
+Gaze,A,550,510,40,33–40
+Gaze,B,554,494,37,33–37
+Pupil,A,550,502,40,32–39
+Pupil,B,554,477,36,32–36
+Heart rate,A,536,497,37,33–37
+Heart rate,B,554,534,39,37–39
+Skin conductance,A,536,339,26,22–26
+Skin conductance,B,554,506,38,35–37

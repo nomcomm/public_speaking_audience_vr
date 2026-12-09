@@ -1,0 +1,183 @@
+measure,trial_position,mean,sem
+Engagement rating (1–5),1,2.014,0.1001
+Engagement rating (1–5),2,2.289,0.1058
+Engagement rating (1–5),3,2.589,0.1233
+Engagement rating (1–5),4,2.539,0.1246
+Engagement rating (1–5),5,2.989,0.1286
+Engagement rating (1–5),6,2.5515,0.1083
+Engagement rating (1–5),7,2.414,0.1144
+Engagement rating (1–5),8,2.625,0.1175
+Engagement rating (1–5),9,2.5821,0.129
+Engagement rating (1–5),10,2.7615,0.1237
+Engagement rating (1–5),11,2.7231,0.1372
+Engagement rating (1–5),12,2.7861,0.1324
+Engagement rating (1–5),13,2.7601,0.1277
+Engagement rating (1–5),14,2.812,0.1272
+Valid eye tracking (share of speech),1,0.9908,0.0121
+Valid eye tracking (share of speech),2,0.9835,0.0112
+Valid eye tracking (share of speech),3,0.9752,0.0089
+Valid eye tracking (share of speech),4,0.9583,0.0071
+Valid eye tracking (share of speech),5,0.9617,0.0084
+Valid eye tracking (share of speech),6,0.9483,0.0073
+Valid eye tracking (share of speech),7,0.9325,0.0075
+Valid eye tracking (share of speech),8,0.9511,0.0068
+Valid eye tracking (share of speech),9,0.9097,0.0111
+Valid eye tracking (share of speech),10,0.8999,0.0123
+Valid eye tracking (share of speech),11,0.9038,0.0109
+Valid eye tracking (share of speech),12,0.8868,0.0118
+Valid eye tracking (share of speech),13,0.8815,0.0145
+Valid eye tracking (share of speech),14,0.8697,0.0149
+Blinks per minute,1,17.1408,0.8901
+Blinks per minute,2,18.5619,0.6484
+Blinks per minute,3,18.1277,0.6016
+Blinks per minute,4,18.4319,0.5613
+Blinks per minute,5,19.4462,0.6064
+Blinks per minute,6,20.0555,0.6378
+Blinks per minute,7,20.0335,0.6584
+Blinks per minute,8,20.6986,0.6054
+Blinks per minute,9,21.6535,0.6175
+Blinks per minute,10,20.569,0.68
+Blinks per minute,11,21.7914,0.7445
+Blinks per minute,12,22.4535,0.8754
+Blinks per minute,13,23.6207,0.683
+Blinks per minute,14,22.6026,0.8871
+Pupil size (z),1,0.004,0.0787
+Pupil size (z),2,0.1586,0.0555
+Pupil size (z),3,0.2274,0.0543
+Pupil size (z),4,0.0012,0.048
+Pupil size (z),5,0.0406,0.0549
+Pupil size (z),6,-0.0127,0.0492
+Pupil size (z),7,0.0155,0.0546
+Pupil size (z),8,-0.0423,0.05
+Pupil size (z),9,-0.0263,0.0529
+Pupil size (z),10,-0.0432,0.0693
+Pupil size (z),11,-0.1276,0.0514
+Pupil size (z),12,-0.0661,0.0798
+Pupil size (z),13,-0.0243,0.0594
+Pupil size (z),14,-0.0935,0.0807
+Looking away (share of speech),1,0.0814,0.0135
+Looking away (share of speech),2,0.0695,0.0071
+Looking away (share of speech),3,0.0667,0.0083
+Looking away (share of speech),4,0.0793,0.0089
+Looking away (share of speech),5,0.0651,0.0072
+Looking away (share of speech),6,0.0787,0.009
+Looking away (share of speech),7,0.0915,0.014
+Looking away (share of speech),8,0.0814,0.0081
+Looking away (share of speech),9,0.08,0.0079
+Looking away (share of speech),10,0.0729,0.0075
+Looking away (share of speech),11,0.0838,0.0074
+Looking away (share of speech),12,0.0875,0.0095
+Looking away (share of speech),13,0.0879,0.0075
+Looking away (share of speech),14,0.0919,0.0105
+Gaze distance from speaker (°),1,6.7673,0.4965
+Gaze distance from speaker (°),2,6.2404,0.2331
+Gaze distance from speaker (°),3,5.9564,0.277
+Gaze distance from speaker (°),4,6.386,0.2436
+Gaze distance from speaker (°),5,5.8645,0.2335
+Gaze distance from speaker (°),6,6.6588,0.4413
+Gaze distance from speaker (°),7,6.8671,0.5893
+Gaze distance from speaker (°),8,6.4307,0.2727
+Gaze distance from speaker (°),9,6.3196,0.2829
+Gaze distance from speaker (°),10,6.2611,0.2712
+Gaze distance from speaker (°),11,6.558,0.2419
+Gaze distance from speaker (°),12,6.688,0.2896
+Gaze distance from speaker (°),13,6.7177,0.238
+Gaze distance from speaker (°),14,6.7627,0.3243
+Heart rate (BPM),1,77.3484,0.4611
+Heart rate (BPM),2,77.5021,0.3477
+Heart rate (BPM),3,77.7258,0.3081
+Heart rate (BPM),4,78.1317,0.3134
+Heart rate (BPM),5,77.9311,0.3363
+Heart rate (BPM),6,77.7489,0.265
+Heart rate (BPM),7,78.241,0.2655
+Heart rate (BPM),8,77.8969,0.2518
+Heart rate (BPM),9,77.8595,0.3158
+Heart rate (BPM),10,77.9239,0.3502
+Heart rate (BPM),11,78.547,0.329
+Heart rate (BPM),12,78.1015,0.4302
+Heart rate (BPM),13,77.9371,0.3354
+Heart rate (BPM),14,78.3627,0.432
+Skin conductance responses per minute,1,2.9327,0.2589
+Skin conductance responses per minute,2,2.6967,0.2187
+Skin conductance responses per minute,3,2.1344,0.1998
+Skin conductance responses per minute,4,2.2291,0.2032
+Skin conductance responses per minute,5,2.1714,0.1818
+Skin conductance responses per minute,6,2.3202,0.2129
+Skin conductance responses per minute,7,2.5359,0.2268
+Skin conductance responses per minute,8,2.8448,0.2131
+Skin conductance responses per minute,9,2.219,0.1989
+Skin conductance responses per minute,10,2.7007,0.226
+Skin conductance responses per minute,11,3.0085,0.1985
+Skin conductance responses per minute,12,2.9029,0.267
+Skin conductance responses per minute,13,2.7518,0.2455
+Skin conductance responses per minute,14,2.7493,0.2431
+Skin conductance level (z),1,0.3826,0.1826
+Skin conductance level (z),2,0.1019,0.1367
+Skin conductance level (z),3,-0.1948,0.1078
+Skin conductance level (z),4,-0.2324,0.1011
+Skin conductance level (z),5,-0.2825,0.0926
+Skin conductance level (z),6,-0.3266,0.0924
+Skin conductance level (z),7,-0.211,0.0893
+Skin conductance level (z),8,0.0764,0.0858
+Skin conductance level (z),9,-0.0032,0.0899
+Skin conductance level (z),10,0.0402,0.0921
+Skin conductance level (z),11,0.0907,0.0923
+Skin conductance level (z),12,0.1263,0.115
+Skin conductance level (z),13,0.1977,0.1283
+Skin conductance level (z),14,0.208,0.1442
+Gaze alignment (speech-specific ISC),1,0.1776,0.0192
+Gaze alignment (speech-specific ISC),2,0.157,0.0167
+Gaze alignment (speech-specific ISC),3,0.202,0.0193
+Gaze alignment (speech-specific ISC),4,0.19,0.0169
+Gaze alignment (speech-specific ISC),5,0.2185,0.0193
+Gaze alignment (speech-specific ISC),6,0.1785,0.0174
+Gaze alignment (speech-specific ISC),7,0.1555,0.0177
+Gaze alignment (speech-specific ISC),8,0.1864,0.0165
+Gaze alignment (speech-specific ISC),9,0.1882,0.0197
+Gaze alignment (speech-specific ISC),10,0.2215,0.019
+Gaze alignment (speech-specific ISC),11,0.1336,0.0197
+Gaze alignment (speech-specific ISC),12,0.1569,0.0203
+Gaze alignment (speech-specific ISC),13,0.1678,0.0223
+Gaze alignment (speech-specific ISC),14,0.1514,0.0209
+Pupil alignment (speech-specific ISC),1,0.0729,0.0255
+Pupil alignment (speech-specific ISC),2,0.1329,0.0245
+Pupil alignment (speech-specific ISC),3,0.113,0.0244
+Pupil alignment (speech-specific ISC),4,0.1,0.0277
+Pupil alignment (speech-specific ISC),5,0.1665,0.026
+Pupil alignment (speech-specific ISC),6,0.0483,0.0295
+Pupil alignment (speech-specific ISC),7,0.1136,0.0274
+Pupil alignment (speech-specific ISC),8,0.1144,0.0281
+Pupil alignment (speech-specific ISC),9,0.0697,0.0287
+Pupil alignment (speech-specific ISC),10,0.0719,0.0258
+Pupil alignment (speech-specific ISC),11,0.0679,0.0286
+Pupil alignment (speech-specific ISC),12,0.0673,0.0305
+Pupil alignment (speech-specific ISC),13,0.0877,0.0287
+Pupil alignment (speech-specific ISC),14,0.0781,0.0303
+Heart rate alignment (speech-specific ISC),1,0.0937,0.024
+Heart rate alignment (speech-specific ISC),2,0.088,0.0219
+Heart rate alignment (speech-specific ISC),3,0.0779,0.0226
+Heart rate alignment (speech-specific ISC),4,0.0688,0.0247
+Heart rate alignment (speech-specific ISC),5,0.0866,0.0325
+Heart rate alignment (speech-specific ISC),6,0.0963,0.024
+Heart rate alignment (speech-specific ISC),7,0.1237,0.0236
+Heart rate alignment (speech-specific ISC),8,0.1096,0.0276
+Heart rate alignment (speech-specific ISC),9,0.0729,0.0256
+Heart rate alignment (speech-specific ISC),10,0.0813,0.0263
+Heart rate alignment (speech-specific ISC),11,0.1112,0.0254
+Heart rate alignment (speech-specific ISC),12,0.0625,0.0274
+Heart rate alignment (speech-specific ISC),13,0.1251,0.0281
+Heart rate alignment (speech-specific ISC),14,0.1139,0.0265
+Skin conductance alignment (speech-specific ISC),1,0.0057,0.0258
+Skin conductance alignment (speech-specific ISC),2,-0.015,0.0258
+Skin conductance alignment (speech-specific ISC),3,0.0155,0.0284
+Skin conductance alignment (speech-specific ISC),4,-0.031,0.027
+Skin conductance alignment (speech-specific ISC),5,0.0066,0.0196
+Skin conductance alignment (speech-specific ISC),6,0.0312,0.0283
+Skin conductance alignment (speech-specific ISC),7,0.0183,0.0275
+Skin conductance alignment (speech-specific ISC),8,0.0215,0.0249
+Skin conductance alignment (speech-specific ISC),9,0.0441,0.0259
+Skin conductance alignment (speech-specific ISC),10,0.0034,0.0277
+Skin conductance alignment (speech-specific ISC),11,-0.0074,0.0271
+Skin conductance alignment (speech-specific ISC),12,0.0414,0.0248
+Skin conductance alignment (speech-specific ISC),13,0.0131,0.0275
+Skin conductance alignment (speech-specific ISC),14,-0.001,0.0257

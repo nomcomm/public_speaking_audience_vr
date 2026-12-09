@@ -1,0 +1,131 @@
+# =============================================================================
+# NSFPS reproducibility package (PI policy 2026-10-28; allowlist form 2026-11-12).
+# Git holds only what collaborators need to rerun the analysis: scripts, results,
+# and DERIVED, DE-IDENTIFIED data. Never raw data (recordings, animations, audio,
+# survey exports), never anything identifying, never secrets.
+# Everything is ignored by default: IRB/, _import_*/, manuscript/, literature/,
+# papers, presentations, agent history. A new folder stays out until allowed here.
+# Same base file in every NSFPS repo (template: 99_ADMIN/_templates/NSFPS_project);
+# only the REPO-SPECIFIC section differs.
+# =============================================================================
+
+# --- 1. ignore everything at the top level ...
+/*
+
+# --- 2. ... then allow the root metadata files
+!/.gitignore
+!/README.md
+!/CITATION.cff
+!/LICENSE
+!/DATA_LOCATION.md
+!/requirements.txt
+
+# --- 3. ... and the package folders
+!/scripts/
+!/results/
+!/data/
+
+# data/: default-deny. Allow derived, de-identified tables explicitly below.
+/data/*
+!/data/.gitkeep
+!/data/README.md
+
+# --- 4. REPO-SPECIFIC allows (derived data folders, extra script folders)
+!/data/02_analysis_dataset/
+# notes in scripts/ stay local; only the README is tracked
+/scripts/*.md
+!/scripts/README.md
+
+# =============================================================================
+# 5. Hard blocks: apply everywhere, including inside allowed folders.
+#    They come last so no allow rule above can override them.
+# =============================================================================
+
+# raw recordings and media
+*.xdf
+*.fbx
+*.bvh
+*.c3d
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.edf
+*.bdf
+*.set
+*.fdt
+*.fif
+*.zip
+*.tar
+*.gz
+
+# large binary arrays
+*.npy
+*.npz
+*.h5
+*.hdf5
+*.mat
+*.pkl
+*.pickle
+*.parquet
+*.feather
+
+# raw / identifiable exports, imported data, old copies
+**/00_raw*/
+**/raw/
+**/_import_*/data/
+**/qualtrics*raw*
+**/*_raw_export*
+**/*ip_location*
+**/*recipient*
+**/OLD/
+**/old/
+
+# paper text, presentations, literature, IRB: never here, at any depth
+**/manuscript/
+**/paper/
+**/presentation*/
+**/literature/
+**/Literature/
+**/LITERATURE/
+**/IRB/
+
+# secrets
+.env
+.env.*
+**/*secret*
+**/*api_key*
+**/*credentials*
+
+# office documents and PDFs (figures produced by scripts may be PDFs)
+*.docx
+*.doc
+*.pptx
+*.xlsx
+*.pdf
+!/results/**/*.pdf
+
+# environments, caches, logs, editors, agent history
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.log
+.ipynb_checkpoints/
+.Rproj.user/
+.Rhistory
+.RData
+renv/library/
+node_modules/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.claude/
+.antigravity/
+.cursor/
